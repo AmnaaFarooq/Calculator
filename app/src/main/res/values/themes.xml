@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Calculator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF9F0A</item>
+        <item name="colorPrimaryVariant">#CC7A00</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor" tools:targetApi="l">#1C1C1E</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <!-- Base button style -->
+    <style name="BaseButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">5dp</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">50dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- Number button -->
+    <style name="NumButton" parent="BaseButton">
+        <item name="android:textColor">@color/num_btn_text</item>
+        <item name="backgroundTint">@color/num_btn_bg</item>
+    </style>
+
+    <!-- Operator button -->
+    <style name="OpButton" parent="BaseButton">
+        <item name="android:textColor">@color/op_btn_text</item>
+        <item name="backgroundTint">@color/op_btn_bg</item>
+    </style>
+
+    <!-- Function button (AC, +/-, %) -->
+    <style name="FuncButton" parent="BaseButton">
+        <item name="android:textColor">@color/func_btn_text</item>
+        <item name="backgroundTint">@color/func_btn_bg</item>
+    </style>
+
+    <!-- Equals button -->
+    <style name="EqButton" parent="BaseButton">
+        <item name="android:textColor">@color/eq_btn_text</item>
+        <item name="backgroundTint">@color/eq_btn_bg</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+
+</resources>
